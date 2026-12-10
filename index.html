@@ -71,7 +71,7 @@
 <body>
 <div class="page">
   <h1>What Shariah investing actually costs on the ASX</h1>
-  <p class="byline">Aneeq Mohamed · using S&amp;P Dow Jones Indices' data as of 30 June 2026</p>
+  <p class="byline">Aneeq Mohamed · using S&amp;P Dow Jones Indices' data as of 30 September 2026</p>
 
   <p class="lead">I run a Shariah-compliant portfolio, and every stock I buy has to clear a screen first. No conventional banks, no companies carrying too much interest-bearing debt, none of a handful of excluded sectors. It's a decision I made for reasons that have nothing to do with returns. But I've wondered for a while what that decision has actually cost me, if anything, compared to just buying the index.</p>
 
@@ -79,7 +79,7 @@
 
   <p>The short version: yes, it's cost something, and more than I expected.</p>
 
-  <p>Over the last three years the Shariah index returned <strong class="num">4.5%</strong> a year, against <strong class="num">10.6%</strong> for the plain ASX 200. Stretch it to five years and it's <strong class="num">4.3%</strong> versus <strong class="num">7.8%</strong>. QTD and YTD actually run the other way, Shariah ahead by a few points, so this isn't a one-way street, but the multi-year gap is the part that would actually matter to someone holding for the long run, which is how I invest anyway.</p>
+  <p>Over the last three years the Shariah index returned <strong class="num">5.9%</strong> a year, against <strong class="num">11.4%</strong> for the plain ASX 200. Stretch it to five years and it's <strong class="num">5.7%</strong> versus <strong class="num">7.7%</strong>. The short-term numbers actually run the other way: the Shariah index is ahead this quarter and this year, and the two are level over one year. So this isn't a one-way street, but the multi-year gap is the part that would actually matter to someone holding for the long run, which is how I invest anyway.</p>
 
   <div class="chart-block">
     <div class="legend">
@@ -113,26 +113,26 @@
     <table>
       <thead><tr><th>Window</th><th>Shariah</th><th>Conventional</th></tr></thead>
       <tbody>
-        <tr><td>3 year</td><td>0.01</td><td>0.58</td></tr>
-        <tr><td>5 year</td><td>&minus;0.00</td><td>0.28</td></tr>
+        <tr><td>3 year</td><td>0.10</td><td>0.64</td></tr>
+        <tr><td>5 year</td><td>0.08</td><td>0.25</td></tr>
       </tbody>
     </table>
   </div>
 
-  <p>A Sharpe ratio near zero basically means you took on risk and were barely paid for it above the risk-free rate. The conventional index wasn't spectacular either, but it was clearly compensating investors better over this stretch.</p>
+  <p>A Sharpe ratio of around 0.1 basically means you took on risk and were barely paid for it above the risk-free rate. The conventional index wasn't spectacular either, but it was clearly compensating investors better over this stretch.</p>
 
   <p>Some of this makes sense once you look at what's actually excluded. Banks are a huge chunk of the ASX 200's weight, and Australian banks have had a strong multi-year run over exactly this period. A basket that structurally can't hold that sector is always going to feel it when that sector is the one leading. It shows up in the valuation numbers too, the Shariah basket trades cheaper on earnings, both trailing and forward P/E, though a little dearer on book value and sales, and it pays a noticeably lower dividend, which lines up with a basket missing high-yield bank stocks.</p>
 
   <div class="table-scroll">
     <table>
-      <caption>As of 30 June 2026</caption>
+      <caption>As of 30 September 2026</caption>
       <thead><tr><th>Metric</th><th>Shariah</th><th>Conventional</th></tr></thead>
       <tbody>
-        <tr><td>P/E, trailing</td><td>18.9</td><td>20.0</td></tr>
+        <tr><td>P/E, trailing</td><td>18.9</td><td>20.3</td></tr>
         <tr><td>P/E, forward</td><td>13.5</td><td>15.6</td></tr>
         <tr><td>Dividend yield</td><td>2.7%</td><td>3.4%</td></tr>
         <tr><td>Price/book</td><td>2.4</td><td>2.1</td></tr>
-        <tr><td>Price/sales</td><td>2.3</td><td>2.2</td></tr>
+        <tr><td>Price/sales</td><td>2.3</td><td>2.1</td></tr>
       </tbody>
     </table>
   </div>
@@ -141,14 +141,15 @@
 
   <details>
     <summary>How I actually got these numbers</summary>
-    <p>I used S&amp;P Dow Jones Indices' own quarterly Shariah scorecard rather than building a stock-by-stock backtest myself. That was a deliberate choice: the S&amp;P/ASX 200 Shariah index is a real, audited index that's actually tracked, not a basket I assembled from historical prices I'd have had to piece together and couldn't fully verify. Their screening methodology follows the standard AAOIFI approach: it excludes companies in conventional banking and finance, alcohol, gambling, and a few similar sectors outright, then applies three financial ratio caps to what's left, debt, cash and interest-bearing securities, and accounts receivable, each capped at roughly a third of market capitalisation (a bit higher for receivables).</p>
-    <p>For the Sharpe ratios, I used the RBA cash rate at the time of writing (4.35% in August 2026, since raised further) as the risk-free rate, applied flatly across both the 3 and 5 year windows. That's a simplification I want to be upfront about: the actual cash rate was a lot lower for part of both periods, so these Sharpe numbers understate how each index did against the risk-free rate that actually applied at the time. I didn't have reliable historical daily cash rate data on hand to do it properly period by period, and I'd rather flag that limitation clearly than quietly paper over it.</p>
-    <p>One number I left out on purpose: the scorecard lists a price-to-cash-flow multiple of 99.0 for the conventional index, which is almost certainly an artefact of a near-zero aggregate cash flow figure rather than a real valuation multiple, so I didn't think it was honest to chart or compare.</p>
+    <p>I used S&amp;P Dow Jones Indices' own quarterly Shariah scorecard rather than building a stock-by-stock backtest myself. That was a deliberate choice: the S&amp;P/ASX 200 Shariah index is a real, published index that S&amp;P calculates and maintains, not a basket I assembled from historical prices I'd have had to piece together and couldn't fully verify. Their screening methodology follows the standard AAOIFI approach: it excludes companies in conventional banking and finance, alcohol, gambling, and a few similar sectors outright, then applies three financial ratio caps to what's left, debt, cash and interest-bearing securities, and accounts receivable, each capped at roughly a third of market capitalisation (a bit higher for receivables).</p>
+    <p>One important caveat: the index only launched on 28 February 2023, and S&amp;P's figures before that date are back-tested, meaning they show how the index would have performed if it had existed. The 3-year numbers here (October 2023 to September 2026) are all live data. The 5-year numbers start in October 2021, so roughly the first 16 months of that window are back-tested, not real performance anyone could have earned.</p>
+    <p>For the Sharpe ratios, I used the RBA cash rate on the scorecard date (4.60% at 30 September 2026, after a rise the day before) as the risk-free rate, applied flatly across both the 3 and 5 year windows. That's a simplification I want to be upfront about: the actual cash rate was a lot lower for part of both periods, so these Sharpe numbers understate how each index did against the risk-free rate that actually applied at the time. I didn't have reliable historical daily cash rate data on hand to do it properly period by period, and I'd rather flag that limitation clearly than quietly paper over it.</p>
+    <p>One number I left out on purpose: the scorecard lists a price-to-cash-flow multiple of 79.6 for the conventional index, which is almost certainly an artefact of a near-zero aggregate cash flow figure rather than a real valuation multiple, so I didn't think it was honest to chart or compare.</p>
     <p>Everything here is total return in AUD, as published, with no fees, transaction costs, or fund-specific tracking error factored in. And this is one window, not a law of nature. The QTD and YTD numbers already show the gap can run the other way when different sectors are leading.</p>
   </details>
 
   <footer>
-    <p>Source: S&amp;P Dow Jones Indices, <a href="https://www.spglobal.com/spdji/en/documents/performance-reports/scorecard-sp-shariah-djim.pdf" target="_blank" rel="noopener">Shariah Indices Scorecard</a>, data as of 30 June 2026. Index page: <a href="https://www.spglobal.com/spdji/en/indices/equity/sp-asx-200-shariah/" target="_blank" rel="noopener">S&amp;P/ASX 200 Shariah</a>. RBA cash rate via <a href="https://www.rba.gov.au/cash-rate-target-overview.html" target="_blank" rel="noopener">rba.gov.au</a>.</p>
+    <p>Source: S&amp;P Dow Jones Indices, <a href="https://www.spglobal.com/spdji/en/documents/performance-reports/scorecard-sp-shariah-djim.pdf" target="_blank" rel="noopener">Shariah Indices Scorecard</a>, data as of 30 September 2026. Index page: <a href="https://www.spglobal.com/spdji/en/indices/equity/sp-asx-200-shariah/" target="_blank" rel="noopener">S&amp;P/ASX 200 Shariah</a>. RBA cash rate via <a href="https://www.rba.gov.au/cash-rate-target-overview.html" target="_blank" rel="noopener">rba.gov.au</a>.</p>
   </footer>
 </div>
 
