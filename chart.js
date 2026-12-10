@@ -75,14 +75,14 @@
   function render(){
     groupedBarChart('chart-returns','tip-returns',{
       categories:['QTD','YTD','1-Yr','3-Yr (ann)','5-Yr (ann)'],
-      series1:[7.0, 2.9, 5.1, 4.5, 4.3],
-      series2:[4.0, 2.4, 6.1, 10.6, 7.8],
+      series1:[2.6, 5.5, 2.8, 5.9, 5.7],
+      series2:[1.3, 3.7, 2.7, 11.4, 7.7],
       directLabel:true
     });
     groupedBarChart('chart-vol','tip-vol',{
       categories:['3-Yr stdev','5-Yr stdev'],
-      series1:[12.6, 14.0],
-      series2:[10.8, 12.4],
+      series1:[13.2, 14.1],
+      series2:[10.7, 12.4],
       directLabel:true
     });
   }
